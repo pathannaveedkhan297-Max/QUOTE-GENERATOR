@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pocket Wisdom – Random Quote &amp; Advice Generator</title>
+  <meta name="description" content="Get a new quote or piece of advice with every click. Copy it or share it.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Young+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1>Pocket Wisdom</h1>
+      <div class="tabs" role="tablist" aria-label="Choose content type">
+        <button class="tab is-active" role="tab" aria-selected="true" data-type="quote" id="tab-quote">Quotes</button>
+        <button class="tab" role="tab" aria-selected="false" data-type="advice" id="tab-advice">Advice</button>
+      </div>
+    </header>
+
+    <section class="card" aria-live="polite" aria-busy="false" id="card">
+      <p class="text" id="text">Loading your first quote…</p>
+      <p class="author" id="author"></p>
+    </section>
+
+    <div class="actions">
+      <button class="btn btn-primary" id="newBtn">New quote</button>
+      <button class="btn" id="copyBtn" disabled>Copy</button>
+      <button class="btn" id="shareBtn" disabled>Share</button>
+    </div>
+
+    <p class="hint">Tip: press <kbd>Space</kbd> or <kbd>N</kbd> for a new one.</p>
+    <p class="status" id="status" role="status"></p>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
